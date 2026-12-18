@@ -1,4 +1,5 @@
 <?php
+require 'auth.php';
 require 'koneksi.php';
 
 $id = filter_var($_GET['id'] ?? null, FILTER_VALIDATE_INT);

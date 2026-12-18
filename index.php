@@ -1,4 +1,5 @@
 <?php
+require 'auth.php';
 require 'koneksi.php';
  
 $sql = 'SELECT p.id_produk, p.merk, p.nama_produk, p.harga, p.stok,
@@ -20,6 +21,7 @@ $hasil = mysqli_query($koneksi, $sql);
         <h1>Daftar Produk</h1>
         <p><a href="pelanggan.php">Kelola pelanggan</a></p>
         <p><a href="tambah.php">Tambah produk</a></p>
+        <p>Login sebagai <?= e($_SESSION['username']) ?> | <a href="logout.php">Logout</a></p>
         <table>
             <tr>
                 <th>Nama</th>

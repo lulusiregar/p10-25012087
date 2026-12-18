@@ -1,4 +1,5 @@
 <?php
+require 'auth.php';
 require 'koneksi.php';
 
 $jenisPelanggan = mysqli_query(
